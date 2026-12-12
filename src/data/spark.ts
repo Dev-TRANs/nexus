@@ -31,6 +31,8 @@ export interface SparkEvent {
   timetableNote?: string;
   notes?: string[]; // チケット等の注記
   rules?: string[]; // ご参加にあたって
+  capacity?: string; // 定員
+  fee?: string; // 参加費
 }
 
 export const events: SparkEvent[] = [
@@ -40,9 +42,9 @@ export const events: SparkEvent[] = [
     date: "2027-02-14",
     dateLabel: "2027.02.14 SUN",
     time: "受付 13:00／開演 14:00／終了予定 20:00",
-    venue: "GROWTH京都河原町",
+    venue: "GROWTH京都河原町（〒600-8001 京都市下京区四条通河原町東入真町68番地 京都河原町ガーデン8階）",
     theme: "関西から日本全国へ！",
-    audience: "高校生・大学生・若手社会人・企業・起業家・行政・金融機関など",
+    audience: "高校生・大学生・社会人・企業・起業家・行政・金融機関など",
     organizer: "学生団体NEXUS LAB",
     category: "Global Startup EXPO 2026（GSE2026）サイドイベント",
     peatixUrl: "https://peatix.com/event/5264919",
@@ -88,6 +90,8 @@ export const events: SparkEvent[] = [
       "登壇者、参加企業、連携団体およびプログラムは変更になる場合があります。",
       "主催者の許可なく、参加者の個人情報や会話内容を外部へ公開することは禁止します。",
     ],
+    capacity: "計100名予定（学生50名・社会人50名）",
+    fee: "学生 無料 ／ 一般社会人 事前1,500円・当日2,500円",
   },
   {
     id: "tokyo-2026",

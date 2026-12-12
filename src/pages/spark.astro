@@ -141,6 +141,14 @@ const labelText = "text-base sm:text-lg font-black text-amber-600 tracking-wider
                   <dt class="pt-4 sm:py-4 font-black text-amber-700 sm:border-b sm:border-slate-100">参加対象</dt>
                   <dd class="pb-4 sm:py-4 text-slate-800 font-medium border-b border-slate-100">{next.audience}</dd>
                 </>)}
+                {next.capacity && (<>
+                  <dt class="pt-4 sm:py-4 font-black text-amber-700 sm:border-b sm:border-slate-100">定員</dt>
+                  <dd class="pb-4 sm:py-4 text-slate-800 font-medium border-b border-slate-100">{next.capacity}</dd>
+                </>)}
+                {next.fee && (<>
+                  <dt class="pt-4 sm:py-4 font-black text-amber-700 sm:border-b sm:border-slate-100">参加費</dt>
+                  <dd class="pb-4 sm:py-4 text-slate-800 font-medium border-b border-slate-100">{next.fee}</dd>
+                </>)}
                 <dt class="pt-4 sm:py-4 font-black text-amber-700">参加申込</dt>
                 <dd class="pb-4 sm:py-4 text-slate-800 font-medium">
                   参加申込にはPeatixを利用します。本ページに掲載する申込リンクから、開催概要や参加条件をご確認のうえ、お申し込みください。一人での参加や、こうしたイベントへの初参加も歓迎します。
